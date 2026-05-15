@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050505" />
+    <meta name="description" content="BlackLine is a clean planner for tasks, bills, and reminders." />
+    <meta property="og:title" content="BlackLine" />
+    <meta property="og:description" content="Plan. Organize. Achieve. A clean planner for tasks, bills, and reminders." />
+    <meta property="og:image" content="assets/blackline-profile-logo.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="BlackLine" />
+    <meta name="twitter:description" content="Plan. Organize. Achieve. A clean planner for tasks, bills, and reminders." />
+    <meta name="twitter:image" content="assets/blackline-profile-logo.png" />
+    <title>BlackLine</title>
+    <link rel="icon" type="image/png" href="assets/blackline-profile-logo.png" />
+    <link rel="apple-touch-icon" href="assets/blackline-profile-logo.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-brand" href="#top" aria-label="BlackLine home">
+        <img src="assets/blackline-logo-cropped.png" alt="" />
+      </a>
+      <nav class="site-nav" aria-label="Website">
+        <a href="#planner">Planner</a>
+        <a href="#method">Method</a>
+        <a href="#features">Features</a>
+        <button class="nav-button" id="siteSettingsButton" type="button">Settings</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-copy-block">
+          <div class="line-badge" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <p class="kicker">Plan. Organize. Achieve.</p>
+          <h1 id="heroTitle">BlackLine</h1>
+          <p class="hero-copy">
+            A sharp daily planner for tasks, bills, and reminders, built around one simple promise: plan it, organize it, achieve it.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#planner">Open planner</a>
+            <a class="secondary-link" href="#method">See the method</a>
+          </div>
+        </div>
+        <div class="hero-mark" aria-hidden="true">
+          <p class="vertical-word">BlackLine</p>
+          <img src="assets/blackline-logo-cropped.png" alt="" />
+          <div class="hero-card-note">
+            <strong>Today</strong>
+            <span>4 planned</span>
+            <span>2 bills</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="metric-strip" aria-label="BlackLine benefits">
+        <div>
+          <strong>01</strong>
+          <span>Plan what matters</span>
+        </div>
+        <div>
+          <strong>02</strong>
+          <span>Organize tasks and bills</span>
+        </div>
+        <div>
+          <strong>03</strong>
+          <span>Achieve visible progress</span>
+        </div>
+      </section>
+
+      <section class="statement-band" aria-label="BlackLine positioning">
+        <p>One list. One line. One day under control.</p>
+      </section>
+
+      <section class="planner-section" id="planner" aria-label="BlackLine planner">
+        <div class="section-copy">
+          <p class="kicker">Interactive planner</p>
+          <h2>Write the line. Work the line. Finish the line.</h2>
+          <p>
+            Add what needs attention, give it a due time, and check it off when it is handled. BlackLine keeps the daily list direct and visible.
+          </p>
+        </div>
+
+        <section class="lock-screen" id="lockScreen" hidden>
+          <img class="lock-logo" src="assets/blackline-logo-cropped.png" alt="" />
+          <h2>Unlock BlackLine</h2>
+          <p class="muted">Enter your passcode to open your planner.</p>
+          <form id="unlockForm" class="auth-form">
+            <label for="unlockCode">Passcode</label>
+            <input id="unlockCode" type="password" inputmode="numeric" autocomplete="current-password" />
+            <p class="form-error" id="unlockError" role="alert"></p>
+            <button class="primary-action" type="submit">Unlock</button>
+          </form>
+        </section>
+
+        <section class="app-screen" id="appScreen">
+          <header class="planner-top">
+            <div>
+              <p class="kicker" id="todayLabel"></p>
+              <h2 id="greeting">Today</h2>
+            </div>
+            <button class="icon-button" id="settingsButton" type="button" aria-label="Open settings">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z" />
+                <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 0 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1A2 2 0 0 1 4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.6-1H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.3 7A2 2 0 0 1 7 4.2l.1.1a1.7 1.7 0 0 0 1.9.3h.1a1.7 1.7 0 0 0 1-1.6V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 1 1.6h.1a1.7 1.7 0 0 0 1.9-.3l.1-.1A2 2 0 0 1 19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1a1.7 1.7 0 0 0 1.6 1h.1a2 2 0 0 1 0 4H21a1.7 1.7 0 0 0-1.6 1Z" />
+              </svg>
+            </button>
+          </header>
+
+          <section class="progress-band" aria-live="polite">
+            <div>
+              <span id="doneCount">0</span>
+              <small>done</small>
+            </div>
+            <div class="progress-track" aria-hidden="true"><span id="progressFill"></span></div>
+            <div>
+              <span id="leftCount">0</span>
+              <small>left</small>
+            </div>
+          </section>
+
+          <form class="composer" id="itemForm">
+            <div class="segmented" role="radiogroup" aria-label="Item type">
+              <label><input type="radio" name="kind" value="task" checked />Task</label>
+              <label><input type="radio" name="kind" value="bill" />Bill</label>
+            </div>
+            <label for="itemTitle">What needs a line through it?</label>
+            <input id="itemTitle" type="text" placeholder="Pay rent, send invoice, call dentist..." autocomplete="off" required />
+            <div class="form-grid">
+              <label>
+                Due
+                <input id="itemDue" type="datetime-local" />
+              </label>
+              <label>
+                Remind
+                <select id="itemReminder">
+                  <option value="0">At due time</option>
+                  <option value="60">1 hour before</option>
+                  <option value="1440">1 day before</option>
+                  <option value="10080">1 week before</option>
+                </select>
+              </label>
+            </div>
+            <button class="primary-action" type="submit">Add to BlackLine</button>
+          </form>
+
+          <nav class="tab-bar" aria-label="Views">
+            <button class="tab is-active" data-filter="all" type="button">All</button>
+            <button class="tab" data-filter="task" type="button">Tasks</button>
+            <button class="tab" data-filter="bill" type="button">Bills</button>
+            <button class="tab" data-filter="open" type="button">Open</button>
+          </nav>
+
+          <section class="list-section">
+            <div class="section-heading">
+              <h2>Today's line</h2>
+              <button class="text-button" id="clearDoneButton" type="button">Clear done</button>
+            </div>
+            <ol class="item-list" id="itemList"></ol>
+            <div class="empty-state" id="emptyState">
+              <strong>Your line is clear.</strong>
+              <span>Add a task or bill to start the day.</span>
+            </div>
+          </section>
+        </section>
+      </section>
+
+      <section class="method-section" id="method" aria-labelledby="methodTitle">
+        <div class="section-copy">
+          <p class="kicker">The method</p>
+          <h2 id="methodTitle">A simple system with no extra noise.</h2>
+        </div>
+        <div class="method-grid">
+          <article>
+            <span></span>
+            <h3>Plan</h3>
+            <p>Capture the day before it scatters. Tasks and bills land in one clean place.</p>
+          </article>
+          <article>
+            <span></span>
+            <h3>Organize</h3>
+            <p>Filter by tasks, bills, or open items so priorities stay easy to scan.</p>
+          </article>
+          <article>
+            <span></span>
+            <h3>Achieve</h3>
+            <p>Check items off and watch your progress move across the line.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="features-section" id="features" aria-label="Feature list">
+        <div>
+          <p class="kicker">Built for follow-through</p>
+          <h2>Less clutter. More completion.</h2>
+        </div>
+        <ul class="feature-list">
+          <li>Daily tasks and bills in one planner</li>
+          <li>Due dates and reminder timing</li>
+          <li>Completion tracking with a visual line</li>
+          <li>Optional local passcode and browser storage</li>
+        </ul>
+      </section>
+    </main>
+
+    <aside class="settings-panel" id="settingsPanel" aria-label="Settings" hidden>
+      <div class="panel-card">
+        <div class="section-heading">
+          <h2>Settings</h2>
+          <button class="icon-button" id="closeSettingsButton" type="button" aria-label="Close settings">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <form id="settingsForm">
+          <label>
+            Name
+            <input id="profileName" type="text" placeholder="Logan" autocomplete="name" />
+          </label>
+          <label>
+            Local passcode
+            <input id="profilePasscode" type="password" inputmode="numeric" placeholder="Optional" autocomplete="new-password" />
+          </label>
+          <label class="switch-row">
+            <span>
+              Notifications
+              <small>Alerts for due and past-due items while the website is open.</small>
+            </span>
+            <input id="notificationsEnabled" type="checkbox" />
+          </label>
+          <button class="primary-action" type="submit">Save settings</button>
+        </form>
+        <p class="panel-note">Data stays in this browser's local storage.</p>
+      </div>
+    </aside>
+
+    <script src="app.js"></script>
+  </body>
+</html>

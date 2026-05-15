@@ -1,0 +1,17 @@
+{
+  "name": "BlackLine",
+  "short_name": "BlackLine",
+  "description": "A clean planner for tasks, bills, and reminders.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "assets/blackline-profile-logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
